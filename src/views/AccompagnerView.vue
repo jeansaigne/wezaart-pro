@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import LayoutView from '@/components/LayoutView.vue'
-import imgAcc from '@/image/image_accompagner.jpg'
 import { ref, onMounted, onUnmounted } from 'vue'
 
 const isScrolled = ref(false)
@@ -39,7 +38,7 @@ const content = [
 </script>
 
 <template>
-  <LayoutView :image="imgAcc">
+  <LayoutView image="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/image/image_accompagner.jpg">
     <h1>accompagner</h1>
     <h2>[DES PROJETS ARTISTIQUES]</h2>
 

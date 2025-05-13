@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import LayoutView from '@/components/LayoutView.vue'
 import { ref } from 'vue'
-import imgContact from '@/image/cotacte.jpg'
 
 const message = ref('')
 
@@ -22,7 +21,7 @@ const envoyerParMail = () => {
 </script>
 
 <template>
-  <LayoutView :image="imgContact">
+  <LayoutView image="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/image/cotacte.jpg">
     <h1>on en parle</h1>
     <h2>[PRENONS CONTACT]</h2>
 

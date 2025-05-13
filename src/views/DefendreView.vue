@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import LayoutView from '@/components/LayoutView.vue'
-import imgDef from '@/image/numerique.jpg'
 import { ref, onMounted, onUnmounted } from 'vue'
 
 const isScrolled = ref(false)
@@ -14,7 +13,7 @@ onUnmounted(() => window.removeEventListener('scroll', handleScroll))
 </script>
 
 <template>
-  <LayoutView :image="imgDef">
+  <LayoutView image="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/image/numerique.jpg">
     <h1>défendre</h1>
     <h2>[DES ENGAGEMENTS IMPACTANTS]</h2>
 

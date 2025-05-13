@@ -8,10 +8,10 @@
       <p>Nous imaginons, co-installons et co-gérons des évènements qui nous sont commandés par un partenaire public ou privé, qui souhaite mettre en avant le contenu, le type
         et la forme de nos propositions, que nous vous présentons brièvement ci-contre</p>
       <div class="pdf-buttons">
-        <a href="/Pdf/enfance.pdf" target="_blank">L'enfance de l'art</a>
-        <a href="/Pdf/Le_sport_et_la_culture_autrement.pdf" target="_blank">Sport et culture</a>
-        <a href="/Pdf/theatre.pdf" target="_blank">Théâtre dans la ville</a>
-        <a href="/Pdf/Les_quartiers_montent_a_la_ville_version_chartee.pdf" target="_blank">Les quartiers montent à la ville</a>
+        <a href="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/Pdf/enfance.pdf" target="_blank">L'enfance de l'art</a>
+        <a href="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/Pdf/Le_sport_et_la_culture_autrement.pdf" target="_blank">Sport et culture</a>
+        <a href="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/Pdf/theatre.pdf" target="_blank">Théâtre dans la ville</a>
+        <a href="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/Pdf/Les_quartiers_montent_a_la_ville_version_chartee.pdf" target="_blank">Les quartiers montent à la ville</a>
       </div>
     </section>
 
@@ -26,9 +26,9 @@
 import Layout from '@/components/LayoutView.vue'
 
 const images = [
-  new URL('@/image/ephemere11-1.jpg', import.meta.url).href,
-  new URL('@/image/img_chauf.jpg', import.meta.url).href,
-  new URL('@/image/420FMR.JPG', import.meta.url).href
+  'https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/image/ephemere11-1.jpg',
+  'https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/image/img_chauf.jpg',
+  'https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/image/420FMR.JPG',
 ]
 
 

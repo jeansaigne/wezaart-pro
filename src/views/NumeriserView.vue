@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import LayoutView from '@/components/LayoutView.vue'
-import imgNum from '@/image/img_num.jpg'
 
 const content = [
   {
@@ -23,7 +22,7 @@ const content = [
 </script>
 
 <template>
-  <LayoutView :image="imgNum">
+  <LayoutView image="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/image/img_num.jpg">
     <h1>numériser</h1>
     <h2>[DES PRATIQUES ARTISTIQUES]</h2>
 

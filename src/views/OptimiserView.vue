@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import LayoutView from '@/components/LayoutView.vue'
-import imgOpt from '@/image/facturation.jpg'
 import { ref, onMounted, onUnmounted } from 'vue'
 
 const isScrolled = ref(false)
@@ -14,7 +13,7 @@ onUnmounted(() => window.removeEventListener('scroll', handleScroll))
 </script>
 
 <template>
-  <LayoutView :image="imgOpt">
+  <LayoutView image="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/image/facturation.jpg">
     <h1>optimiser</h1>
     <h2>[DES RESSOURCES HYBRIDES]</h2>
 

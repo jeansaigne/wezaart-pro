@@ -1,16 +1,15 @@
 <template>
+  <!-- Vidéo mobile -->
+  <div class="mobile-video" v-if="isMobile">
+    <video autoplay muted loop playsinline>
+      <source src="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/video/homepage.mp4" type="video/mp4" />
+    </video>
+  </div>
   <div class="home-wrapper">
-    <!-- Vidéo mobile -->
-    <div class="mobile-video" v-if="isMobile">
-      <video autoplay muted loop playsinline>
-        <source src="../video/homepage.mp4" type="video/mp4" />
-      </video>
-    </div>
-
     <!-- NAVBAR -->
     <header class="navbar">
       <div class="nav-left">
-        <img src="/src/image/logo_w_top.png" alt="logo" />
+        <img src="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/image/logo_w_top.png" alt="logo" />
       </div>
       <div class="burger" @click="toggleMenu" v-if="isMobile">☰</div>
       <nav :class="{ 'nav-center': true, open: menuOpen || !isMobile }">
@@ -31,7 +30,7 @@
           <main>
             <h4 class="welcome">BIENVENUE CHEZ</h4>
             <div class="image-container">
-              <img src="/src/image/logo_w_pro1_transparent.png" alt="logo" />
+              <img src="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/image/logo_w_pro1_transparent.png" alt="logo" />
             </div>
             <p class="intro">VERS UNE CONNEXION DU PUBLIC AU MONDE CULTUREL</p>
             <p>Né en 2013 d'un projet de start up dédié au monde de la culture,
@@ -47,15 +46,15 @@
           <footer class="footer">
             <div class="footer-block">
               <div class="footer-left-group">
-                <img src="/src/image/logoWezaartProBlanc.png" alt="Logo Wezaart Pro" class="logo-mini" />
-                <a href="#" class="footer-social"><img src="/src/image/facebook.png" alt="Facebook" /></a>
-                <a href="#" class="footer-social"><img src="/src/image/instagram.png" alt="Instagram" /></a>
-                <a href="#" class="footer-social"><img src="/src/image/linkedin.png" alt="LinkedIn" /></a>
+                <img src="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/image/logoWezaartProBlanc.png" alt="Logo Wezaart Pro" class="logo-mini" />
+                <a href="#" class="footer-social"><img src="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/image/facebook.png" alt="Facebook" /></a>
+                <a href="#" class="footer-social"><img src="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/image/instagram.png" alt="Instagram" /></a>
+                <a href="#" class="footer-social"><img src="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/image/linkedin.png" alt="LinkedIn" /></a>
               </div>
               <div class="footer-right-group">
-                <img src="/src/image/logoWezaartFMRBlanc.png" alt="Logo FMR" class="logo-mini" />
-                <a href="#" class="footer-social"><img src="/src/image/facebook.png" alt="Facebook" /></a>
-                <a href="#" class="footer-social"><img src="/src/image/instagram.png" alt="Instagram" /></a>
+                <img src="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/image/logoWezaartFMRBlanc.png" alt="Logo FMR" class="logo-mini" />
+                <a href="#" class="footer-social"><img src="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/image/facebook.png" alt="Facebook" /></a>
+                <a href="#" class="footer-social"><img src="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/image/instagram.png" alt="Instagram" /></a>
               </div>
             </div>
           </footer>
@@ -64,7 +63,7 @@
 
       <div class="right" v-if="!isMobile">
         <video autoplay muted loop playsinline class="video">
-          <source src="../video/homepage.mp4" type="video/mp4" />
+          <source src="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/video/homepage.mp4" type="video/mp4" />
         </video>
       </div>
     </div>
@@ -83,22 +82,24 @@ onMounted(() => { checkScreen(); window.addEventListener('resize', checkScreen) 
 
 <style scoped>
 .container {
+  position: relative;
   display: flex;
   height: 100vh;
   overflow: hidden;
   font-family: 'Arial', sans-serif;
 }
 .home-wrapper {
+  position: relative;
   width: 100vw;
   height: 100%;
   overflow-x: hidden;
   background-color: black;
 }
 .navbar {
-  position: absolute;
+  position: fixed;
   top: 0; left: 0;
   width: 100%;
-  padding: 0 1.5rem;
+  padding: 1rem 1.5rem 0.5rem;
   z-index: 10;
   display: flex;
   align-items: center;
@@ -106,9 +107,11 @@ onMounted(() => { checkScreen(); window.addEventListener('resize', checkScreen) 
   color: white;
   font-size: 0.85rem;
   min-height: 4rem;
+  background: rgba(0, 0, 0, 0.9);
 }
 .nav-left img {
   height: 3rem;
+  margin-top: 0.2rem;
 }
 .burger {
   display: none;
@@ -141,13 +144,13 @@ onMounted(() => { checkScreen(); window.addEventListener('resize', checkScreen) 
   display: flex;
   justify-content: center;
   align-items: flex-start;
-  padding: 6rem 2rem 2rem;
+  padding: 5rem 1rem 2rem;
   text-align: center;
   z-index: 1;
 }
 .left.overlay {
-  background: rgba(0, 0, 0, 0.6);
-  position: relative;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
 }
 .left-content {
   display: flex;
@@ -198,10 +201,12 @@ p.intro {
 }
 .mobile-video {
   position: fixed;
-  top: 0; left: 0;
-  width: 100%;
-  height: 100%;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
   z-index: -1;
+  pointer-events: none;
 }
 /* FOOTER */
 .footer {
@@ -237,6 +242,7 @@ p.intro {
 }
 @media (max-width: 768px) {
   .container {
+    position: relative;
     flex-direction: column;
     height: auto;
   }
@@ -259,11 +265,12 @@ p.intro {
     top: 4.5rem;
     left: 0;
     width: 100%;
-    padding: 1rem 0;
+    padding: 0.2rem 0;
     z-index: 9;
   }
   .nav-center.open {
     display: flex;
+    gap: 0.3rem;
   }
   .nav-center a {
     padding: 0.1rem 0;

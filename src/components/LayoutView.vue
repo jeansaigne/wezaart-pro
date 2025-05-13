@@ -4,7 +4,7 @@
     <header class="main-nav" :class="{ scrolled: isScrolled }">
       <div class="nav-content">
         <RouterLink to="/" @click="closeMenu">
-          <img src="/src/image/logo_w_pro2_noir.png" alt="Logo" class="nav-logo" />
+          <img src="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/image/logo_w_pro2_noir.png" alt="Logo" class="nav-logo" />
         </RouterLink>
         <button class="burger" @click="toggleMenu" aria-label="Menu">
           <span></span><span></span><span></span>
@@ -43,15 +43,15 @@
     <footer class="page-footer" :class="{ dark: darkFooter }">
       <div class="footer-block">
         <div class="footer-left-group">
-          <img src="/src/image/logoWezaartPro.png" alt="Logo Wezaart Pro" class="logo-mini" />
-          <a href="#" class="footer-social"><img src="/src/image/facebook_noir.svg" alt="Facebook" /></a>
-          <a href="#" class="footer-social"><img src="/src/image/instagram_noir.svg" alt="Instagram" /></a>
-          <a href="#" class="footer-social"><img src="/src/image/linkedin_noir.svg" alt="LinkedIn" /></a>
+          <img src="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/image/logoWezaartPro.png" alt="Logo Wezaart Pro" class="logo-mini" />
+          <a href="#" class="footer-social"><img src="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/image/facebook_noir.svg" alt="Facebook" /></a>
+          <a href="#" class="footer-social"><img src="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/image/instagram_noir.svg" alt="Instagram" /></a>
+          <a href="#" class="footer-social"><img src="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/image/linkedin_noir.svg" alt="LinkedIn" /></a>
         </div>
         <div class="footer-right-group">
-          <img src="/src/image/logoWezaartFMR.png" alt="Logo FMR" class="logo-mini" />
-          <a href="#" class="footer-social"><img src="/src/image/facebook_noir.svg" alt="Facebook" /></a>
-          <a href="#" class="footer-social"><img src="/src/image/instagram_noir.svg" alt="Instagram" /></a>
+          <img src="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/image/logoWezaartFMR.png" alt="Logo FMR" class="logo-mini" />
+          <a href="#" class="footer-social"><img src="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/image/facebook_noir.svg" alt="Facebook" /></a>
+          <a href="#" class="footer-social"><img src="https://assets-wezaart-pro.s3.eu-west-1.amazonaws.com/image/instagram_noir.svg" alt="Instagram" /></a>
         </div>
       </div>
     </footer>
